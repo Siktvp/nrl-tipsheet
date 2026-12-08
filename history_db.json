@@ -2,7 +2,7 @@
   "meta": {
     "schema_version": 1,
     "created_at": "2026-03-23T22:00:00Z",
-    "last_updated": "2026-12-01T10:20:09Z"
+    "last_updated": "2026-12-08T07:22:37Z"
   },
   "rounds": [
     {
@@ -13483,7 +13483,7 @@
       "round_id": "2026-R32",
       "season": 2026,
       "round_number": 32,
-      "generated_at": "2026-12-01T10:20:09Z",
+      "generated_at": "2026-12-08T07:22:37Z",
       "bankroll_start": 0.0,
       "stake_per_game": 0.0,
       "strategy": "flat_compounding",
@@ -13492,7 +13492,7 @@
           "game_id": "Parramatta Eels-Gold Coast Titans",
           "home_team": "Parramatta Eels",
           "away_team": "Gold Coast Titans",
-          "kickoff": "2027-02-28T02:30:00Z",
+          "kickoff": "2027-02-27T02:30:00Z",
           "recommended_bet": {
             "bet_type": "H2H",
             "team": "Parramatta Eels",
@@ -13568,7 +13568,7 @@
           "game_id": "Melbourne Storm-Wests Tigers",
           "home_team": "Melbourne Storm",
           "away_team": "Wests Tigers",
-          "kickoff": "2027-02-28T04:30:00Z",
+          "kickoff": "2027-02-27T04:30:00Z",
           "recommended_bet": {
             "bet_type": "H2H",
             "team": "Wests Tigers",
@@ -13649,12 +13649,12 @@
             "bet_type": "H2H",
             "team": "Brisbane Broncos",
             "description": "Brisbane Broncos to win",
-            "odds": 2.65,
+            "odds": 2.64,
             "model_prob": 0.4672,
-            "implied_prob": 0.3774,
-            "edge": 0.0898,
+            "implied_prob": 0.3788,
+            "edge": 0.0884,
             "label": "VALUE",
-            "value_score": 0.042,
+            "value_score": 0.0413,
             "point": null
           },
           "h2h_bets": [
@@ -13662,13 +13662,13 @@
               "bet_type": "H2H",
               "team": "Brisbane Broncos",
               "description": "Brisbane Broncos to win",
-              "odds": 2.65,
+              "odds": 2.64,
               "model_prob": 0.4672,
-              "implied_prob": 0.3774,
-              "edge": 0.0898,
+              "implied_prob": 0.3788,
+              "edge": 0.0884,
               "label": "VALUE",
-              "value_score": 0.042,
-              "exp_return": 12.38
+              "value_score": 0.0413,
+              "exp_return": 12.33
             },
             {
               "bet_type": "H2H",
@@ -13688,25 +13688,25 @@
               "bet_type": "Line",
               "team": "Brisbane Broncos",
               "description": "Brisbane Broncos +6.5",
-              "odds": 1.87,
+              "odds": 1.88,
               "model_prob": 0.3721,
-              "implied_prob": 0.5348,
-              "edge": -0.1627,
+              "implied_prob": 0.5319,
+              "edge": -0.1598,
               "label": null,
               "value_score": 0,
-              "exp_return": 6.96
+              "exp_return": 7.0
             },
             {
               "bet_type": "Line",
               "team": "Sydney Roosters",
               "description": "Sydney Roosters -6.5",
-              "odds": 1.92,
+              "odds": 1.91,
               "model_prob": 0.5562,
-              "implied_prob": 0.5208,
-              "edge": 0.0354,
+              "implied_prob": 0.5236,
+              "edge": 0.0326,
               "label": "VALUE",
-              "value_score": 0.0197,
-              "exp_return": 10.68
+              "value_score": 0.0181,
+              "exp_return": 10.62
             }
           ],
           "ats_picks": [],
@@ -13725,12 +13725,12 @@
             "bet_type": "H2H",
             "team": "Canterbury Bulldogs",
             "description": "Canterbury Bulldogs to win",
-            "odds": 2.76,
+            "odds": 2.74,
             "model_prob": 0.3977,
-            "implied_prob": 0.3623,
-            "edge": 0.0354,
+            "implied_prob": 0.365,
+            "edge": 0.0327,
             "label": "VALUE",
-            "value_score": 0.0141,
+            "value_score": 0.013,
             "point": null
           },
           "h2h_bets": [
@@ -13738,25 +13738,25 @@
               "bet_type": "H2H",
               "team": "Canterbury Bulldogs",
               "description": "Canterbury Bulldogs to win",
-              "odds": 2.76,
+              "odds": 2.74,
               "model_prob": 0.3977,
-              "implied_prob": 0.3623,
-              "edge": 0.0354,
+              "implied_prob": 0.365,
+              "edge": 0.0327,
               "label": "VALUE",
-              "value_score": 0.0141,
-              "exp_return": 10.98
+              "value_score": 0.013,
+              "exp_return": 10.9
             },
             {
               "bet_type": "H2H",
               "team": "New Zealand Warriors",
               "description": "New Zealand Warriors to win",
-              "odds": 1.44,
+              "odds": 1.45,
               "model_prob": 0.6023,
-              "implied_prob": 0.6944,
-              "edge": -0.0921,
+              "implied_prob": 0.6897,
+              "edge": -0.0874,
               "label": null,
               "value_score": 0,
-              "exp_return": 8.67
+              "exp_return": 8.73
             }
           ],
           "spread_bets": [
@@ -13764,25 +13764,25 @@
               "bet_type": "Line",
               "team": "Canterbury Bulldogs",
               "description": "Canterbury Bulldogs +6.5",
-              "odds": 1.91,
+              "odds": 1.9,
               "model_prob": 0.1644,
-              "implied_prob": 0.5236,
-              "edge": -0.3592,
+              "implied_prob": 0.5263,
+              "edge": -0.3619,
               "label": null,
               "value_score": 0,
-              "exp_return": 3.14
+              "exp_return": 3.12
             },
             {
               "bet_type": "Line",
               "team": "New Zealand Warriors",
               "description": "New Zealand Warriors -6.5",
-              "odds": 1.89,
+              "odds": 1.9,
               "model_prob": 0.744,
-              "implied_prob": 0.5291,
-              "edge": 0.2149,
+              "implied_prob": 0.5263,
+              "edge": 0.2177,
               "label": "STRONG VALUE",
-              "value_score": 0.1599,
-              "exp_return": 14.06
+              "value_score": 0.162,
+              "exp_return": 14.14
             }
           ],
           "ats_picks": [],
@@ -13801,12 +13801,12 @@
             "bet_type": "H2H",
             "team": "North Queensland Cowboys",
             "description": "North Queensland Cowboys to win",
-            "odds": 2.07,
+            "odds": 2.06,
             "model_prob": 0.693,
-            "implied_prob": 0.4831,
-            "edge": 0.2099,
+            "implied_prob": 0.4854,
+            "edge": 0.2076,
             "label": "STRONG VALUE",
-            "value_score": 0.1455,
+            "value_score": 0.1439,
             "point": null
           },
           "h2h_bets": [
@@ -13814,25 +13814,25 @@
               "bet_type": "H2H",
               "team": "North Queensland Cowboys",
               "description": "North Queensland Cowboys to win",
-              "odds": 2.07,
+              "odds": 2.06,
               "model_prob": 0.693,
-              "implied_prob": 0.4831,
-              "edge": 0.2099,
+              "implied_prob": 0.4854,
+              "edge": 0.2076,
               "label": "STRONG VALUE",
-              "value_score": 0.1455,
-              "exp_return": 14.35
+              "value_score": 0.1439,
+              "exp_return": 14.28
             },
             {
               "bet_type": "H2H",
               "team": "St George Illawarra Dragons",
               "description": "St George Illawarra Dragons to win",
-              "odds": 1.75,
+              "odds": 1.76,
               "model_prob": 0.307,
-              "implied_prob": 0.5714,
-              "edge": -0.2644,
+              "implied_prob": 0.5682,
+              "edge": -0.2612,
               "label": null,
               "value_score": 0,
-              "exp_return": 5.37
+              "exp_return": 5.4
             }
           ],
           "spread_bets": [
@@ -13852,13 +13852,13 @@
               "bet_type": "Line",
               "team": "St George Illawarra Dragons",
               "description": "St George Illawarra Dragons -1.5",
-              "odds": 1.93,
+              "odds": 1.92,
               "model_prob": 0.05,
-              "implied_prob": 0.5181,
-              "edge": -0.4681,
+              "implied_prob": 0.5208,
+              "edge": -0.4708,
               "label": null,
               "value_score": 0,
-              "exp_return": 0.97
+              "exp_return": 0.96
             }
           ],
           "ats_picks": [],
@@ -13877,12 +13877,12 @@
             "bet_type": "H2H",
             "team": "Cronulla Sutherland Sharks",
             "description": "Cronulla Sutherland Sharks to win",
-            "odds": 2.49,
+            "odds": 2.48,
             "model_prob": 0.4457,
-            "implied_prob": 0.4016,
-            "edge": 0.0441,
+            "implied_prob": 0.4032,
+            "edge": 0.0425,
             "label": "VALUE",
-            "value_score": 0.0197,
+            "value_score": 0.0189,
             "point": null
           },
           "h2h_bets": [
@@ -13890,25 +13890,25 @@
               "bet_type": "H2H",
               "team": "Cronulla Sutherland Sharks",
               "description": "Cronulla Sutherland Sharks to win",
-              "odds": 2.49,
+              "odds": 2.48,
               "model_prob": 0.4457,
-              "implied_prob": 0.4016,
-              "edge": 0.0441,
+              "implied_prob": 0.4032,
+              "edge": 0.0425,
               "label": "VALUE",
-              "value_score": 0.0197,
-              "exp_return": 11.1
+              "value_score": 0.0189,
+              "exp_return": 11.05
             },
             {
               "bet_type": "H2H",
               "team": "Dolphins",
               "description": "Dolphins to win",
-              "odds": 1.53,
+              "odds": 1.54,
               "model_prob": 0.5543,
-              "implied_prob": 0.6536,
-              "edge": -0.0993,
+              "implied_prob": 0.6494,
+              "edge": -0.0951,
               "label": null,
               "value_score": 0,
-              "exp_return": 8.48
+              "exp_return": 8.54
             }
           ],
           "spread_bets": [
@@ -13953,12 +13953,12 @@
             "bet_type": "H2H",
             "team": "Penrith Panthers",
             "description": "Penrith Panthers to win",
-            "odds": 1.98,
+            "odds": 1.99,
             "model_prob": 0.5111,
-            "implied_prob": 0.5051,
-            "edge": 0.006,
+            "implied_prob": 0.5025,
+            "edge": 0.0086,
             "label": "MARGINAL",
-            "value_score": 0.0031,
+            "value_score": 0.0044,
             "point": null
           },
           "h2h_bets": [
@@ -13978,13 +13978,13 @@
               "bet_type": "H2H",
               "team": "Penrith Panthers",
               "description": "Penrith Panthers to win",
-              "odds": 1.98,
+              "odds": 1.99,
               "model_prob": 0.5111,
-              "implied_prob": 0.5051,
-              "edge": 0.006,
+              "implied_prob": 0.5025,
+              "edge": 0.0086,
               "label": "MARGINAL",
-              "value_score": 0.0031,
-              "exp_return": 10.12
+              "value_score": 0.0044,
+              "exp_return": 10.17
             }
           ],
           "spread_bets": [
@@ -13992,25 +13992,25 @@
               "bet_type": "Line",
               "team": "Newcastle Knights",
               "description": "Newcastle Knights -1.5",
-              "odds": 1.9,
+              "odds": 1.89,
               "model_prob": 0.0917,
-              "implied_prob": 0.5263,
-              "edge": -0.4346,
+              "implied_prob": 0.5291,
+              "edge": -0.4374,
               "label": null,
               "value_score": 0,
-              "exp_return": 1.74
+              "exp_return": 1.73
             },
             {
               "bet_type": "Line",
               "team": "Penrith Panthers",
               "description": "Penrith Panthers +1.5",
-              "odds": 1.9,
+              "odds": 1.91,
               "model_prob": 0.75,
-              "implied_prob": 0.5263,
-              "edge": 0.2237,
+              "implied_prob": 0.5236,
+              "edge": 0.2264,
               "label": "STRONG VALUE",
-              "value_score": 0.1678,
-              "exp_return": 14.25
+              "value_score": 0.1698,
+              "exp_return": 14.32
             }
           ],
           "ats_picks": [],
@@ -14105,12 +14105,12 @@
             "bet_type": "H2H",
             "team": "South Sydney Rabbitohs",
             "description": "South Sydney Rabbitohs to win",
-            "odds": 1.9,
+            "odds": 1.91,
             "model_prob": 0.5736,
-            "implied_prob": 0.5263,
-            "edge": 0.0473,
+            "implied_prob": 0.5236,
+            "edge": 0.05,
             "label": "VALUE",
-            "value_score": 0.0271,
+            "value_score": 0.0287,
             "point": null
           },
           "h2h_bets": [
@@ -14118,25 +14118,25 @@
               "bet_type": "H2H",
               "team": "Canberra Raiders",
               "description": "Canberra Raiders to win",
-              "odds": 1.9,
+              "odds": 1.89,
               "model_prob": 0.4264,
-              "implied_prob": 0.5263,
-              "edge": -0.0999,
+              "implied_prob": 0.5291,
+              "edge": -0.1027,
               "label": null,
               "value_score": 0,
-              "exp_return": 8.1
+              "exp_return": 8.06
             },
             {
               "bet_type": "H2H",
               "team": "South Sydney Rabbitohs",
               "description": "South Sydney Rabbitohs to win",
-              "odds": 1.9,
+              "odds": 1.91,
               "model_prob": 0.5736,
-              "implied_prob": 0.5263,
-              "edge": 0.0473,
+              "implied_prob": 0.5236,
+              "edge": 0.05,
               "label": "VALUE",
-              "value_score": 0.0271,
-              "exp_return": 10.9
+              "value_score": 0.0287,
+              "exp_return": 10.96
             }
           ],
           "spread_bets": [
